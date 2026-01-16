@@ -2,9 +2,9 @@ package h3;
 
 public class H3_main {
     public static void main(String[] args) {
-        int[] testArray1234 = { 5, 2, 9, 1, 5, 6 };
-        testArray1234 = mergeSort(testArray1234);
-        printArray(testArray1234);
+        // int[] testArray1234 = { 5, 2, 9, 1, 5, 6 };
+        // testArray1234 = mergeSort(testArray1234);
+        // printArray(testArray1234);
     }
 
     public static void printArray(int[] array) {
