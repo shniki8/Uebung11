@@ -5,17 +5,12 @@ public class H3_main {
         int[] testArray1234 = { 5, 2, 9, 1, 5, 6 };
         testArray1234 = mergeSort(testArray1234);
         printArray(testArray1234);
-        test();
     }
 
     public static void printArray(int[] array) {
         for (int i = 0; i < array.length; i++) {
             System.out.println(array[i]);
         }
-    }
-
-    public static int test() {
-        return 0;
     }
 
     public static int[] mergeSort(int[] array) {
